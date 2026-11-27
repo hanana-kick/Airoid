@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+.cxx/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android / IDE
+local.properties
+captures/
+*.apk
+*.aab
+*.apk.*
+*.dex
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.DS_Store
+
+# 서명 키 (저장소 밖 ~/.android/keys 에 보관)
+*.jks
+*.keystore
+keystore.properties
+.kotlin/
+# graphify 산출물
+.codegraph/
